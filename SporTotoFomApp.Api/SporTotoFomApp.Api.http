@@ -1,0 +1,6 @@
+@SporTotoFomApp.Api_HostAddress = http://localhost:5121
+
+GET {{SporTotoFomApp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
